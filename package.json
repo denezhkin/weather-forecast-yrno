@@ -1,0 +1,40 @@
+{
+  "name": "weather-forecast-service",
+  "version": "1.0.0",
+  "description": "Weather forecast API service fetching daily temperatures using yr.no API",
+  "main": "dist/server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:tsx": "tsx src/server.ts",
+    "cli:tsx": "tsx src/server.ts & sleep 2 && tsx src/cli/weather.cli.ts"
+  },
+  "keywords": [
+    "weather",
+    "forecast",
+    "service",
+    "API",
+    "TypeScript",
+    "Node",
+    "Docker"
+  ],
+  "author": "Aleksei Denezhkin",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "geo-tz": "^8.1.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.8",
+    "prettier": "^3.8.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

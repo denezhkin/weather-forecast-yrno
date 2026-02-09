@@ -8,12 +8,12 @@
   },
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "dev": "tsx watch --env-file=.env src/server.ts",
     "typecheck": "tsc --noEmit",
     "build": "tsc",
-    "start": "node dist/server.js",
-    "start:tsx": "tsx src/server.ts",
-    "cli:tsx": "tsx src/server.ts & sleep 2 && tsx src/cli/weather.cli.ts"
+    "start": "node --env-file=.env dist/server.js",
+    "start:tsx": "tsx --env-file=.env src/server.ts",
+    "cli:tsx": "tsx --env-file=.env src/server.ts & sleep 2 && tsx src/cli/weather.cli.ts"
   },
   "keywords": [
     "weather",
